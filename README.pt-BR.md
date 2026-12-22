@@ -10,9 +10,9 @@ Desenvolvo APIs REST e microsserviços que se mantêm consistentes quando algo f
 
 | Projeto | O que mostra | Stack |
 | --- | --- | --- |
-| [TicketFlow](https://github.com/joaoalbertorsc/ticketflow-microservices) | 7 serviços atrás de um API Gateway, Saga orquestrada, circuit breakers com Resilience4j, sem venda acima da capacidade sob concorrência, mais de 230 testes | Java 21, Spring Boot 4, Spring Cloud Gateway, PostgreSQL, MongoDB, Redis, Testcontainers |
-| [Order Management System](https://github.com/joaoalbertorsc/order-management-system) | Processamento de pedidos orientado a eventos, com producer e consumers idempotentes, optimistic locking e 43 testes | Java 21, Spring Boot 3.5, Apache Kafka (KRaft), MongoDB, Docker |
-| [streaming-api](https://github.com/joaoalbertorsc/streaming-api) | Projeto de prática: planos, perfis, catálogo com restrição por idade e histórico de visualização | Java, Spring Boot, JWT, TDD |
+| [TicketFlow](https://github.com/joaoalbertorsc/ticketflow-microservices) | 6 serviços atrás de um API Gateway, Saga orquestrada com compensações, circuit breakers com Resilience4j, sem venda acima da capacidade sob concorrência, mais de 230 testes | Java 21, Spring Boot 4, Spring Cloud Gateway, PostgreSQL, MongoDB, Redis, Testcontainers |
+| [Order Management System](https://github.com/joaoalbertorsc/order-management-system) | Pedidos orientados a eventos que resistem a quedas do Kafka e do MongoDB: circuit breaker, dead letter topics, `Idempotency-Key`, tracing entre os 3 serviços, 87 testes com cerca de 95% das linhas cobertas | Java 21, Spring Boot 3.5, Apache Kafka (KRaft), MongoDB, Resilience4j, Prometheus, Grafana, Zipkin, Testcontainers, Docker |
+| [streaming-api](https://github.com/joaoalbertorsc/streaming-api) | Projeto de prática: planos, perfis, catálogo com restrição por idade e plano, histórico de visualização e avaliações | Java 21, Spring Boot 3.5, Spring Security (JWT), PostgreSQL, Flyway, Testcontainers |
 
 ## Stack
 
